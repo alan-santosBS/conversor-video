@@ -1,0 +1,7 @@
+# Para rodar o programa pelo código-fonte
+imageio-ffmpeg     # traz o FFmpeg (conversão)
+tkinterdnd2        # arrastar e soltar arquivos (opcional)
+
+# Só para gerar o .exe (gerar_exe.ps1)
+pyinstaller
+pillow

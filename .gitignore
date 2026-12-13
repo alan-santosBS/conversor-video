@@ -1,0 +1,42 @@
+# --- Gerados pelo build (gerar_exe.ps1 / PyInstaller) ---
+build/
+dist/
+*.spec
+
+# --- Binários grandes (o FFmpeg é baixado pelo pip: imageio-ffmpeg) ---
+*.exe
+*.dll
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Logs e temporários ---
+*.log
+*.tmp
+*.convertendo.*
+
+# --- Mídias de teste (não suba vídeos, músicas ou legendas pessoais) ---
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.srt
+*.iso
+*.vob
+
+# --- Editores / sistema ---
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
